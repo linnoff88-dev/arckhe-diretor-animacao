@@ -30,7 +30,7 @@ Spec YAML `pixflow.movie/v1`. Render: `node cli/pixflow-motion.mjs render spec.y
    de transiçêo; NUNCA calcular starts na mêo).
 6. **SPEC + RENDER** — escrever o YAML, `validate`, render. Durações de cena = as da decupagem.
 7. **VERIFICAR** — frames por cena + brilho frame-a-frame em 2 fronteiras (anti-pisca; receita em
-   `~/projetos/diretor-animacao/DICAS-CORRECOES.md` nº 1). Entregar com tabela do que foi decidido.
+   `~/projetos/arckhe-diretor-animacao/DICAS-CORRECOES.md` nº 1). Entregar com tabela do que foi decidido.
 
 ## Regras de ouro
 - **Timing de fonte única**: a narraçêo governa as durações; transiçêo com overlap encurta a
@@ -43,5 +43,5 @@ Spec YAML `pixflow.movie/v1`. Render: `node cli/pixflow-motion.mjs render spec.y
 
 ## Referências
 - [references/gramatica-direcao.md](references/gramatica-direcao.md) — a gramática completa.
-- `~/projetos/diretor-animacao/DICAS-CORRECOES.md` — armadilhas de render e diagnósticos.
-- `~/projetos/diretor-animacao/piloto-f0/` — pilotos e A/Bs que validaram cada regra.
+- `~/projetos/arckhe-diretor-animacao/DICAS-CORRECOES.md` — armadilhas de render e diagnósticos.
+- `~/projetos/arckhe-diretor-animacao/piloto-f0/` — pilotos e A/Bs que validaram cada regra.

@@ -97,7 +97,7 @@ whips em 29.1s e 72.1s → whoosh em 28.95/71.95; shimmer em 37.3/121.9.
 
 ```bash
 # 1. decupagem.json (26 cenas, fadeIn = duraçêo da transiçêo da fronteira ANTERIOR — vale p/ whip, crossfade E dip)
-node ~/.claude/skills/diretor-animacao/scripts/montar-trilha.mjs decupagem.json narracao.wav
+node ~/.claude/skills/arckhe-diretor-animacao/scripts/montar-trilha.mjs decupagem.json narracao.wav
 # 2. baixar música/SFX (ARCKHÉvox, acima) + sintetizar shimmer + mixar trilha-master.wav
 # 3. spec YAML (defaults: look cARCKHÉ-dramatico, parallax 0, cut) → validate → render
 cd ~/projetos/pixflow/skill

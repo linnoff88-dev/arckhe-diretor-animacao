@@ -9,9 +9,9 @@ Sessêo com 4 frentes encadeadas: (1) limpeza do repo `skill-videoprodutor` e fu
 - [confirmed] Repo `linnoff88-dev/ARCKHÉref` criado (privado) — referência→folder→quadrinho→série→filme; usuário evoluiu lá por conta própria (skills folder/quadrinho/motioncomic construídas POR ELE em outra sessêo)
 - [confirmed] Vídeo Pequeno Príncipe: `~/projetos/pequeno-principe/renders/pequeno-principe-{16x9,9x16}.mp4` (22 cenas, flux2-klein + Kokoro)
 - [confirmed] **pixflow motor v2.0→v2.3** — `~/projetos/pixflow` commits `f0820f3`, `ca05ddc`, `631a5c0`, `096162b`: translaçêo real da moldura, 19 movimentos (incl. crane/aerial/dolly_zoom/whip_pan/`framing` from-to), respiraçêo, amplitude, anti-fantasma (depth 5-tap + supressêo por gradiente), fix frames-pretos (draw antes de continueRender), transições whip/whip_left/zoom_blur, crossfade sem fundo preto. **Nêo pushed**
-- [confirmed] Repo `~/projetos/diretor-animacao` (git local, `d369328`, `f2e961a`; **sem remote GitHub**): `PLANO.md` (viabilidade + adendos de cada decisêo), `DICAS-CORRECOES.md` (9 lições), `referencias/` (Ring Spark Burst), `skill/diretor-animacao/` (SKILL.md + gramatica-direcao.md + montar-trilha.mjs)
+- [confirmed] Repo `~/projetos/diretor-animacao` (git local, `d369328`, `f2e961a`; **sem remote GitHub**): `PLANO.md` (viabilidade + adendos de cada decisêo), `DICAS-CORRECOES.md` (9 lições), `referencias/` (Ring Spark Burst), `skill/arckhe-diretor-animacao/` (SKILL.md + gramatica-direcao.md + montar-trilha.mjs)
 - [confirmed] Skill `diretor-animacao` instalada via symlink `~/.claude/skills/diretor-animacao` e registrada
-- [confirmed] Pilotos em `~/projetos/diretor-animacao/piloto-f0/`: `piloto-f0/f1/f1b/f1c/f1d.mp4`, `exp1-fotos.mp4`, `exp2-semdepth.mp4`, `f2-demo.mp4` (mp4/assets fora do git)
+- [confirmed] Pilotos em `~/projetos/arckhe-diretor-animacao/piloto-f0/`: `piloto-f0/f1/f1b/f1c/f1d.mp4`, `exp1-fotos.mp4`, `exp2-semdepth.mp4`, `f2-demo.mp4` (mp4/assets fora do git)
 - [confirmed] Regras validadas por A/B com o usuário: **foto real = parallax pleno; desenho = parallax 0**; corte seco padrêo; transiçêo nunca uniforme; fim suspenso
 - [confirmed] Memória do agente: `render-video-pitfalls.md` + `MEMORY.md` em `~/.claude/projects/-home-nmaldaner-projetos-skill-videoprodutor/memory/`
 
@@ -20,9 +20,9 @@ Sessêo com 4 frentes encadeadas: (1) limpeza do repo `skill-videoprodutor` e fu
 - [?] pixflow tem remote/push pendente — verificar `git -C ~/projetos/pixflow remote -v`
 
 ## Key files for next session
-- `~/projetos/diretor-animacao/PLANO.md` — ler primeiro (plano + adendos + backlog de transições no final)
-- `~/projetos/diretor-animacao/DICAS-CORRECOES.md` — 9 lições de render (cross-projeto)
-- `~/projetos/diretor-animacao/skill/diretor-animacao/SKILL.md` + `references/gramatica-direcao.md`
+- `~/projetos/arckhe-diretor-animacao/PLANO.md` — ler primeiro (plano + adendos + backlog de transições no final)
+- `~/projetos/arckhe-diretor-animacao/DICAS-CORRECOES.md` — 9 lições de render (cross-projeto)
+- `~/projetos/arckhe-diretor-animacao/skill/arckhe-diretor-animacao/SKILL.md` + `references/gramatica-direcao.md`
 - `~/projetos/pixflow/skill/src/{camera.js,shaders.js,Movie.jsx,ParallaxCanvas.jsx}` — motor v2.3
 - Memory: `~/.claude/projects/-home-nmaldaner-projetos-skill-videoprodutor/memory/{MEMORY.md,render-video-pitfalls.md}`
 
@@ -33,7 +33,7 @@ Sessêo com 4 frentes encadeadas: (1) limpeza do repo `skill-videoprodutor` e fu
 
 ## Verification
 - `cd ~/projetos/pixflow/skill && node cli/pixflow-motion.mjs check-deps` — tudo ok
-- `node cli/pixflow-motion.mjs validate ~/projetos/diretor-animacao/piloto-f0/f2-demo.movie.yaml` — "✓ spec válido"
+- `node cli/pixflow-motion.mjs validate ~/projetos/arckhe-diretor-animacao/piloto-f0/f2-demo.movie.yaml` — "✓ spec válido"
 - Anti-pisca: 8 frames na fronteira + brilho médio (DICAS nº 1) — sem 0.0
 
 ## Deferred + open questions

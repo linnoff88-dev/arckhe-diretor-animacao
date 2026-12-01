@@ -1,8 +1,8 @@
 # diretor-animacao
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -10,12 +10,12 @@
 
 ## Recursos
 
-- **Skill `diretor-animacao`** (`skill/diretor-animacao/SKILL.md`) ê¢â¬â fluxo completo VER ê¢â â OUVIR ê¢â â DECIDIR ê¢â â DECUPAGEM ê¢â â TRILHA ê¢â â SPEC + RENDER ê¢â â VERIFICAR.
+- **Skill `diretor-animacao`** (`skill/arckhe-diretor-animacao/SKILL.md`) ê¢â¬â fluxo completo VER ê¢â â OUVIR ê¢â â DECIDIR ê¢â â DECUPAGEM ê¢â â TRILHA ê¢â â SPEC + RENDER ê¢â â VERIFICAR.
 - **AnêÂ¡lise visual por imagem**: tipo (foto ê¢â â parallax 2.5D pleno; desenho ê¢â â parallax 0 ê¢â¬â regra validada por A/B), conteêÂºdo, emoêÂ§êÂ£o e ponto de interesse `at: [x,y]` para framing.
 - **DireêÂ§êÂ£o por beat de narraêÂ§êÂ£o**: 18 movimentos de cêÂ¢mera (incl. crane, aerial, dolly zoom, whip pan) + `framing` from/to, com regras duras de alternêÂ¢ncia, amplitude (ê¢â°Â¤2 dramêÂ¡ticos seguidos) e **fim suspenso** (êÂºltimo plano êÂ© o mais calmo).
 - **TransiêÂ§êÂµes por fronteira, nunca uniformes**: `cut` (padrêÂ£o, ~70%) / `whip` / `whip_left` / `zoom_blur` / `dip_to_black` / `crossfade`.
 - **Multi-shot**: imagens ricas viram 2ê¢â¬â4 shots, com a narraêÂ§êÂ£o podendo atravessar o corte.
-- **GramêÂ¡tica cARCKHêtogrêÂ¡fica** completa em `skill/diretor-animacao/references/gramatica-direcao.md` (tabela mestra movimento êâ beat, curva de 3 atos).
+- **GramêÂ¡tica cARCKHêtogrêÂ¡fica** completa em `skill/arckhe-diretor-animacao/references/gramatica-direcao.md` (tabela mestra movimento êâ beat, curva de 3 atos).
 - **`montar-trilha.mjs`** ê¢â¬â monta a trilha de êÂ¡udio a partir da decupagem compensando os overlaps de transiêÂ§êÂ£o (timing de fonte êÂºnica: a narraêÂ§êÂ£o governa as duraêÂ§êÂµes).
 - **`DICAS-CORRECOES.md`** ê¢â¬â 9 liêÂ§êÂµes de render cross-projeto (anti-pisca, frames pretos, anti-fantasma etc.).
 - **`piloto-f0/`** ê¢â¬â pilotos F0ê¢â¬Â¦F1d, experimentos (fotos reais, sem depth) e demo F2, com specs `*.movie.yaml` e decupagens que validaram cada regra.
@@ -58,7 +58,7 @@ Checagem rêÂ¡pida: `cd ~/projetos/pixflow/skill && node cli/pixflow-motion.
 ## Estrutura
 
 ```
-skill/diretor-animacao/   # a skill (SKILL.md, gramêÂ¡tica, montar-trilha.mjs)
+skill/arckhe-diretor-animacao/   # a skill (SKILL.md, gramêÂ¡tica, montar-trilha.mjs)
 piloto-f0/                # pilotos, experimentos e specs .movie.yaml
 referencias/              # estudos de referêÂªncia (Ring Spark Burst)
 PLANO.md                  # plano de viabilidade + adendos + backlog
@@ -71,6 +71,6 @@ HANDOFF.md                # estado da êÂºltima sessêÂ£o
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
