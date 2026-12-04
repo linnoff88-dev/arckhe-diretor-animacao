@@ -54,7 +54,7 @@ com 1 vale contemplativo → cresce ao clímax (burst/whip) → fecha suspenso (
 ## 6. Look / luz por emoçêo
 | Emoçêo do beat | Look |
 |---|---|
-| drama / peso / abertura | `cARCKHÉ-dramatico` |
+| drama / peso / abertura | `cinema-dramatico` |
 | encanto / sonho / ternura | `sonho-etereo` |
 | dureza / perda | `noir-film` |
 | energia / açêo | `acao-epico` |

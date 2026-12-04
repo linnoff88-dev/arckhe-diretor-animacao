@@ -16,7 +16,7 @@ Por serem 1280×720 (< 1920), zooms ficaram ≤1.6×.
 
 ## 2. Decupagem final (26 shots de 21 imagens)
 
-**Ato 1 — O deserto** (`cARCKHÉ-dramatico` → `sonho-etereo` na apariçêo)
+**Ato 1 — O deserto** (`cinema-dramatico` → `sonho-etereo` na apariçêo)
 
 | # | Img | Beat | Movimento | Transiçêo → |
 |---|-----|------|-----------|-------------|
@@ -67,7 +67,7 @@ As ferramentas: `~/projetos/ARCKHÉvox/musica_v1.py` e `sfx_v1.py` (Freesound).
 
 ```bash
 cd ~/projetos/ARCKHÉvox && set -a && source .env && set +a
-python3 musica_v1.py --query "calm piano cARCKHÉtic ambient" --min-duration 110 --list-only
+python3 musica_v1.py --query "calm piano cinematic ambient" --min-duration 110 --list-only
 python3 musica_v1.py --query "..." --pick 0 --outdir <destino>   # baixa
 ```
 
@@ -99,7 +99,7 @@ whips em 29.1s e 72.1s → whoosh em 28.95/71.95; shimmer em 37.3/121.9.
 # 1. decupagem.json (26 cenas, fadeIn = duraçêo da transiçêo da fronteira ANTERIOR — vale p/ whip, crossfade E dip)
 node ~/.claude/skills/arckhe-diretor-animacao/scripts/montar-trilha.mjs decupagem.json narracao.wav
 # 2. baixar música/SFX (ARCKHÉvox, acima) + sintetizar shimmer + mixar trilha-master.wav
-# 3. spec YAML (defaults: look cARCKHÉ-dramatico, parallax 0, cut) → validate → render
+# 3. spec YAML (defaults: look cinema-dramatico, parallax 0, cut) → validate → render
 cd ~/projetos/pixflow/skill
 node cli/pixflow-motion.mjs validate ~/projetos/pequeno-principe/filme/pequeno-principe.movie.yaml
 node cli/pixflow-motion.mjs render   ~/projetos/pequeno-principe/filme/pequeno-principe.movie.yaml saida.mp4

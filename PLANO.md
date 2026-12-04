@@ -1,5 +1,5 @@
 # Plano de viabilidade — skill "Diretor de Animaçêo"
-### imagens prontas (mistas) + narraçêo → filme com cara de cARCKHÉ, sem IA generativa de vídeo
+### imagens prontas (mistas) + narraçêo → filme com cara de cinema, sem IA generativa de vídeo
 
 > **Veredito: VIÁVEL.** O motor (~70%) já existe no ecossistema (pixflow). O que falta é
 > (a) o **diretor automático** que decide câmera/tempo/luz POR imagem a partir da narraçêo, e
@@ -29,7 +29,7 @@ O teste de sucesso: 50 imagens parecem um filme dirigido, nêo um slideshow.
 |---|---|---|
 | **9 movimentos de câmera** | ✅ pronto | push_in, pull_out, ken_burns, pan (6 direções), dolly, orbit, float, **handheld** (tremor procedural!), static — todos com intensity/easing (`skill/src/camera.js`) |
 | **Parallax 2.5D** | ✅ pronto | Depth-Anything-V2 via transformers.js (local, sem torch), UV displacement GLSL (`shaders.js`) |
-| **6 looks cARCKHÉtográficos** | ✅ pronto | cARCKHÉ-dramatico, noir, retro-vhs, sonho-etereo, acao-epico, sci-fi — grain/vinheta/aberraçêo/bloom/lift-gain/exposiçêo/saturaçêo (`looks.js`) |
+| **6 looks cinematográficos** | ✅ pronto | cinema-dramatico, noir, retro-vhs, sonho-etereo, acao-epico, sci-fi — grain/vinheta/aberraçêo/bloom/lift-gain/exposiçêo/saturaçêo (`looks.js`) |
 | **3 transições** | ✅ pronto | cut, crossfade, dip_to_black |
 | **Spec declarativo** | ✅ pronto | YAML `pixflow.movie/v1`: por cena → image, duration, camera, look, effects, caption, transition |
 | **Trilha de áudio** | ✅ pronto | `audio.track` sincronizada (Remotion `<Audio/>`) |
@@ -133,9 +133,9 @@ effects{}, hold{}, transition_out{}` + global: `narration, music, arc`.
 | Fase | Entrega | Esforço estimado |
 |---|---|---|
 | **F0 — Piloto "dá pra sentir"** | 5 imagens mistas + 1 narraçêo → filme usando SÓ o pixflow atual + timing de narraçêo. Valida o pipeline e expõe o que falta na prática. | 1 sessêo |
-| **F1 — Motor+** | os 7 upgrades do motor (b1–b7) no pixflow, um por vez, com clipe de teste de cada efeito. Prioridade: rack focus, eventos de luz, transições GLSL (sêo o que mais "vende" cARCKHÉ). | 2–4 sessões |
+| **F1 — Motor+** | os 7 upgrades do motor (b1–b7) no pixflow, um por vez, com clipe de teste de cada efeito. Prioridade: rack focus, eventos de luz, transições GLSL (sêo o que mais "vende" cinema). | 2–4 sessões |
 | **F2 — O Diretor** | a skill: narraçêo+imagens → análise → decupagem automática → spec v2 → render. Inclui o "knowledge pack" destilado (gramática mdd + Ken Burns + tabela conteúdo→movimento) como referência da skill. | 2–3 sessões |
-| **F3 — Polimento de cARCKHÉ** | curva dramática global (intensidade cresce ao clímax), beat-sync com música, color grade por emoçêo/ato, modo revisêo (preview por cena, regenerar 1 cena). | contínuo |
+| **F3 — Polimento de cinema** | curva dramática global (intensidade cresce ao clímax), beat-sync com música, color grade por emoçêo/ato, modo revisêo (preview por cena, regenerar 1 cena). | contínuo |
 
 **Marco de validaçêo:** ao fim da F2, rodar o teste real — as suas 50 imagens + narraçêo → filme
 de uma vez, e comparar com o Pequeno Príncipe (que vira o "antes").

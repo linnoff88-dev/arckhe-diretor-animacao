@@ -12,7 +12,7 @@ output:
   filename: piloto-f1c.mp4
 
 defaults:
-  look: cARCKHÉ-dramatico
+  look: cinema-dramatico
   transition_out:
     type: cut
     duration: 0

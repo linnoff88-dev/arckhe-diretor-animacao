@@ -1,6 +1,6 @@
 ---
 name: diretor-animacao
-description: O Diretor de Animaçêo — transforma IMAGENS PRONTAS (fotos reais e/ou ilustrações) + NARRAÇêO em um FILME profissional, sem IA generativa de vídeo. Analisa cada imagem (visêo), segmenta a narraçêo em beats, e decide POR imagem a câmera (18 movimentos + framing from/to), duraçêo, transiçêo, look e parallax, seguindo gramática cARCKHÉtográfica. Render via pixflow (motor v2.3). Use quando o usuário der um conjunto de imagens + narraçêo (áudio ou texto) e pedir "vira filme", "anima essas imagens", "dirige esse material", "filme com essas fotos", "motion film das imagens".
+description: O Diretor de Animaçêo — transforma IMAGENS PRONTAS (fotos reais e/ou ilustrações) + NARRAÇêO em um FILME profissional, sem IA generativa de vídeo. Analisa cada imagem (visêo), segmenta a narraçêo em beats, e decide POR imagem a câmera (18 movimentos + framing from/to), duraçêo, transiçêo, look e parallax, seguindo gramática cinematográfica. Render via pixflow (motor v2.3). Use quando o usuário der um conjunto de imagens + narraçêo (áudio ou texto) e pedir "vira filme", "anima essas imagens", "dirige esse material", "filme com essas fotos", "motion film das imagens".
 ---
 
 # Diretor de Animaçêo

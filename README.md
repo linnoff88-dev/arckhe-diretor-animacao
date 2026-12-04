@@ -2,7 +2,7 @@
 
 # diretor-animacao
 
-**O Diretor de Animação** — transforma **imagens prontas** (fotos reais e/ou ilustrações) + **narração** (áudio ou texto) em um **filme MP4 profissional, sem IA generativa de vídeo**. A skill analisa cada imagem com visão, segmenta a narração em beats e decide por imagem a câmera, duração, transição, look e parallax, seguindo gramática carckhetográfica. O render é determinístico, via motor [pixflow](../pixflow) v2.3+.
+**O Diretor de Animação** — transforma **imagens prontas** (fotos reais e/ou ilustrações) + **narração** (áudio ou texto) em um **filme MP4 profissional, sem IA generativa de vídeo**. A skill analisa cada imagem com visão, segmenta a narração em beats e decide por imagem a câmera, duração, transição, look e parallax, seguindo gramática cinematográfica. O render é determinístico, via motor [pixflow](https://linnoff88-dev.github.io/arckhe-diretor-animacao/) v2.3+.
 
 ## Recursos
 
@@ -11,7 +11,7 @@
 - **Direção por beat de narração**: 18 movimentos de câmera (incl. crane, aerial, dolly zoom, whip pan) + `framing` from/to, com regras duras de alternância, amplitude (≤2 dramáticos seguidos) e **fim suspenso** (último plano é o mais calmo).
 - **Transições por fronteira, nunca uniformes**: `cut` (padrão, ~70%) / `whip` / `whip_left` / `zoom_blur` / `dip_to_black` / `crossfade`.
 - **Multi-shot**: imagens ricas viram 2–4 shots, com a narração podendo atravessar o corte.
-- **Gramática carckhetográfica** completa em `skill/arckhe-diretor-animacao/references/gramatica-direcao.md` (tabela mestra movimento × beat, curva de 3 atos).
+- **Gramática cinematográfica** completa em `skill/arckhe-diretor-animacao/references/gramatica-direcao.md` (tabela mestra movimento × beat, curva de 3 atos).
 - **`montar-trilha.mjs`** — monta a trilha de áudio a partir da decupagem compensando os overlaps de transição (timing de fonte única: a narração governa as durações).
 - **`DICAS-CORRECOES.md`** — 9 lições de render cross-projeto (anti-pisca, frames pretos, anti-fantasma etc.).
 - **`piloto-f0/`** — pilotos F0…F1d, experimentos (fotos reais, sem depth) e demo F2, com specs `*.movie.yaml` e decupagens que validaram cada regra.

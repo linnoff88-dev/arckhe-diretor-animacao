@@ -11,7 +11,7 @@ tem uma dinâmica diferente**: 12 shots, 12 setups de câmera distintos (lente, 
 E três deles sêo **burst cuts**: cortes curtíssimos em sequência (glasses read → jab line → body drop).
 
 **Transposiçêo pro nosso caso (50 imagens + narraçêo):** hoje tratamos 1 imagem = 1 cena = 1 movimento.
-O salto de cARCKHÉ é o diretor poder **decompor 1 imagem em 2–4 shots**: wide da imagem → corte seco →
+O salto de cinema é o diretor poder **decompor 1 imagem em 2–4 shots**: wide da imagem → corte seco →
 close numa regiêo específica → corte → outra regiêo. O motor JÁ aceita a mesma imagem em várias cenas;
 falta o **enquadramento por regiêo** (ver feature 1).
 
